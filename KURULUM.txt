@@ -1,0 +1,11 @@
+BAL İSG — ANİMASYONLU GİRİŞ
+
+1. ZIP içeriğini sitenizin ana dizinine çıkarın (cPanel: public_html).
+2. index.html ile assets klasörü aynı dizinde kalmalıdır.
+3. Siteyi açın ve aşağı kaydırın: baret, gözlük, yelek, eldivenler ve iş ayakkabıları sırayla yerleşir.
+4. Yukarı kaydırınca ekipmanlar tekrar kenarlara döner.
+
+Mevcut dosyaların üzerine yüklerken aynı adlı dosyaların değiştirilmesine izin verin. Güncel görünüm için tarayıcıyı Ctrl+F5 ile yenileyin.
+Bilgisayarda önizleme için ZIP dosyasını çıkardıktan sonra index.html dosyasını açabilirsiniz.
+
+Animasyon fare tekerleği, dokunmatik kaydırma ve ekrandaki ilerletme düğmesiyle çalışır. Hareketi azalt ayarı etkin olan cihazlarda tamamlanmış, sabit görünüm sunulur.

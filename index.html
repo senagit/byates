@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BAL İSG Danışmanlık ve Dökümantasyon Hizmetleri</title>
   <title>Ankara İSG Danışmanlığı | BAL İSG İş Güvenliği ve Dokümantasyon</title>
 
   <meta name="description"
@@ -154,101 +153,6 @@
     .navbar-toggler {
       color: #fff;
       box-shadow: none !important;
-    }
-
-    .hero-section {
-      position: relative;
-      width: 100%;
-      min-height: 100vh;
-      overflow: hidden;
-      background: linear-gradient(135deg, #12385f, #1e6b55);
-      color: #fff;
-    }
-
-    .hero-section::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(90deg,
-          rgba(18, 56, 95, .88),
-          rgba(29, 79, 125, .62),
-          rgba(62, 168, 87, .34)),
-        url("isg-banner.png") center/cover no-repeat;
-      z-index: 1;
-    }
-
-    #particles-js {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 2;
-      opacity: .45;
-      overflow: hidden;
-    }
-
-    #particles-js canvas {
-      width: 100% !important;
-      height: 100% !important;
-      display: block;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 3;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      padding-top: 120px;
-      padding-bottom: 70px;
-    }
-
-    .hero-box {
-      max-width: 780px;
-    }
-
-    .hero-subtitle {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 22px;
-      border: 1px solid rgba(255, 255, 255, .35);
-      background: rgba(255, 255, 255, .10);
-      border-radius: 50px;
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: 2px;
-      margin-bottom: 22px;
-      color: #fff;
-    }
-
-    .hero-title {
-      font-size: 64px;
-      font-weight: 950;
-      line-height: 1.08;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-      text-shadow: 0 8px 28px rgba(0, 0, 0, .38);
-    }
-
-    .hero-title span {
-      color: #72df82;
-    }
-
-    .hero-desc {
-      max-width: 680px;
-      font-size: 19px;
-      line-height: 1.75;
-      color: rgba(255, 255, 255, .88);
-      margin-bottom: 34px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      gap: 15px;
-      flex-wrap: wrap;
-      align-items: center;
     }
 
     .btn-main,
@@ -1130,6 +1034,10 @@
 
     }
   </style>
+  <link rel="stylesheet" href="assets/safety/safety-hero.css?v=20261023">
+  <link rel="preload" as="image" href="assets/safety/worker.webp">
+  <link rel="preload" as="image" href="assets/safety/equipment.webp">
+  <noscript><style>.safety-footer,.safety-stage-note{display:none}.safety-layout{bottom:45px}</style></noscript>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18167588788">
 </script>
@@ -1169,45 +1077,67 @@
     </nav>
   </header>
 
-  <section class="hero-section">
-    <div id="particles-js"></div>
-
-    <div class="container hero-content">
-      <div class="hero-box">
-        <div class="hero-subtitle">
-          <i class="fa-solid fa-shield-halved"></i>
-          İSG DANIŞMANLIK VE DÖKÜMANTASYON HİZMETLERİ
+  <section id="safety-hero" class="safety-hero" aria-labelledby="safety-title">
+    <div class="safety-viewport">
+      <div class="safety-inner">
+        <div class="safety-layout">
+          <div class="safety-copy">
+            <p class="safety-eyebrow">BAL İSG · İŞ SAĞLIĞI VE GÜVENLİĞİ</p>
+            <h1 id="safety-title" class="safety-title">Güvenli bir<br class="desktop-break"> iş günü,<br> <span>doğru adımla<br class="desktop-break"> başlar.</span></h1>
+            <p class="safety-intro">İnsanı merkeze alan iş güvenliği. Risk analizinden saha denetimine, eğitimden dokümantasyona işletmenizin yanındayız.</p>
+            <div class="safety-actions">
+              <a class="safety-action" href="tel:+905531640660">Birlikte çalışalım <span aria-hidden="true">↗</span></a>
+              <a class="safety-action secondary" href="#hizmetler">Hizmetleri keşfet <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="safety-proof"><span>Mevzuata uyum</span><span>Uzman kadro</span><span>Profesyonel destek</span></div>
+            <noscript><p class="safety-fallback-note">Koruyucu ekipman, güvenli çalışma kültürünün bir parçasıdır.</p></noscript>
+          </div>
+          <div class="safety-scene" role="img" aria-label="Gerçekçi bir çalışan ve kişisel koruyucu ekipmanları. Aşağı kaydırdıkça baret, koruyucu gözlük, reflektif yelek, eldivenler ve iş ayakkabıları çalışanın üzerine yerleşir.">
+            <div class="scene-caption" aria-hidden="true"><span>HER DETAYDA GÜVENLİK</span><span>BAL İSG</span></div>
+            <div class="safety-aura" aria-hidden="true"></div>
+            <div class="safety-orbit" aria-hidden="true"></div>
+            <div class="safety-character" aria-hidden="true">
+              <img class="safety-person" src="assets/safety/worker.webp" alt="" width="1024" height="1536" fetchpriority="high" decoding="async" draggable="false">
+              <div class="safety-gears">
+                <div class="safety-gear" data-piece="helmet"><div class="ppe-sprite"><img src="assets/safety/equipment.webp" alt="" width="1024" height="1536" decoding="async" draggable="false" style="width:441.379310%;height:887.861272%;left:-168.103448%;top:-17.341040%;"></div><span class="gear-label"><b>01</b>Baret</span></div>
+                <div class="safety-gear" data-piece="glasses"><div class="ppe-sprite"><img src="assets/safety/equipment.webp" alt="" width="1024" height="1536" decoding="async" draggable="false" style="width:530.569948%;height:2133.333333%;left:-212.953368%;top:-279.166667%;"></div><span class="gear-label"><b>02</b>Koruyucu gözlük</span></div>
+                <div class="safety-gear" data-piece="vest"><div class="ppe-sprite"><img src="assets/safety/equipment.webp" alt="" width="1024" height="1536" decoding="async" draggable="false" style="width:246.153846%;height:256.856187%;left:-73.076923%;top:-53.511706%;"></div><span class="gear-label"><b>03</b>Reflektif yelek</span></div>
+                <div class="safety-gear" data-piece="glove-left"><div class="ppe-sprite"><img src="assets/safety/equipment.webp" alt="" width="1024" height="1536" decoding="async" draggable="false" style="width:769.924812%;height:711.111111%;left:-148.120301%;top:-406.481481%;"></div><span class="gear-label"><b>04</b>Eldiven</span></div>
+                <div class="safety-gear" data-piece="glove-right"><div class="ppe-sprite"><img src="assets/safety/equipment.webp" alt="" width="1024" height="1536" decoding="async" draggable="false" style="width:800.000000%;height:707.834101%;left:-545.312500%;top:-404.608295%;"></div></div>
+                <div class="safety-gear" data-piece="boot-left"><div class="ppe-sprite"><img src="assets/safety/equipment.webp" alt="" width="1024" height="1536" decoding="async" draggable="false" style="width:575.280899%;height:898.245614%;left:-148.314607%;top:-771.929825%;"></div><span class="gear-label"><b>05</b>İş ayakkabısı</span></div>
+                <div class="safety-gear" data-piece="boot-right"><div class="ppe-sprite"><img src="assets/safety/equipment.webp" alt="" width="1024" height="1536" decoding="async" draggable="false" style="width:572.067039%;height:872.727273%;left:-338.547486%;top:-750.000000%;"></div></div>
+              </div>
+            </div>
+            <div class="safety-stage-note" aria-hidden="true">Güvenlik, ilk adımla başlar.</div>
+          </div>
         </div>
-
-        <h1 class="hero-title">
-          Büyük Firmalara <span>Güvenli</span><br>
-          Çözüm Ortağı
-        </h1>
-
-        <p class="hero-desc">
-          İş sağlığı ve güvenliği danışmanlığı, risk analizi, saha denetimi,
-          eğitim ve yasal dökümantasyon süreçlerinde kurumsal işletmelere
-          profesyonel destek sağlıyoruz.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="tel:+905531640660" class="btn-main">
-            <i class="fa-solid fa-phone"></i> Hemen Ara
-          </a>
-
-          <a href="#hizmetler" class="btn-outline-custom">
-            <i class="fa-solid fa-clipboard-check"></i> Hizmetleri İncele
-          </a>
-        </div>
-
-        <div class="hero-badges">
-          <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i> Mevzuata Uyum</div>
-          <div class="hero-badge"><i class="fa-solid fa-user-tie"></i> Uzman Kadro</div>
-          <div class="hero-badge"><i class="fa-solid fa-file-signature"></i> Profesyonel Döküman</div>
+        <div class="safety-footer">
+          <div class="safety-timeline">
+            <div class="safety-status">
+              <span class="safety-status-text" role="status" aria-live="polite">İşe başlamadan önce, doğru ekipman.</span>
+              <span class="safety-count" aria-hidden="true">00 / 05</span>
+            </div>
+            <ol class="safety-steps" aria-label="Koruyucu ekipmanlar">
+              <li><span>01</span>Baret</li>
+              <li><span>02</span>Gözlük</li>
+              <li><span>03</span>Yelek</li>
+              <li><span>04</span>Eldiven</li>
+              <li><span>05</span>Ayakkabı</li>
+            </ol>
+          </div>
+          <div class="safety-controls">
+            <button type="button" class="safety-scroll" aria-label="Koruyucu ekipman animasyonunu bir adım ilerlet">
+              <span class="safety-scroll-icon" aria-hidden="true"></span>
+              <span><span class="safety-scroll-text">Kaydırın, ekipmanlar yerini alsın</span><small>Her adımda, insanı koruyoruz.</small></span>
+            </button>
+            <a class="safety-skip" href="#hizmetler">İçeriğe geç ↗</a>
+            <button class="safety-replay" type="button">Yeniden izle ↺</button>
+          </div>
         </div>
       </div>
     </div>
   </section>
+
 
   <section class="counter-section">
     <div class="container">
@@ -2481,87 +2411,9 @@
     <i class="fa-brands fa-whatsapp"></i>
   </a>
 
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-
-  <script>
-    particlesJS("particles-js", {
-      particles: {
-        number: { value: 70, density: { enable: true, value_area: 900 } },
-        color: { value: "#ffffff" },
-        shape: { type: "circle" },
-        opacity: { value: 0.38, random: true },
-        size: { value: 3, random: true },
-        line_linked: {
-          enable: true,
-          distance: 145,
-          color: "#ffffff",
-          opacity: 0.22,
-          width: 1
-        },
-        move: {
-          enable: true,
-          speed: 1,
-          direction: "none",
-          random: false,
-          straight: false,
-          out_mode: "out"
-        }
-      },
-      interactivity: {
-        detect_on: "canvas",
-        events: {
-          onhover: { enable: false },
-          onclick: { enable: false },
-          resize: true
-        }
-      },
-      retina_detect: true
-    });
-
-    $(window).on("scroll", function () {
-      if ($(this).scrollTop() > 70) {
-        $(".main-header").css({
-          "background": "rgba(6,27,48,.96)",
-          "box-shadow": "0 6px 25px rgba(0,0,0,.18)"
-        });
-      } else {
-        $(".main-header").css({
-          "background": "rgba(7,31,56,.35)",
-          "box-shadow": "none"
-        });
-      }
-    });
-
-    let counted = false;
-
-    $(window).on("scroll", function () {
-      if ($('.counter-section').length) {
-        let oTop = $('.counter-section').offset().top - window.innerHeight;
-
-        if (!counted && $(window).scrollTop() > oTop) {
-          $('.counter').each(function () {
-            let $this = $(this);
-            let countTo = $this.attr('data-count');
-
-            $({ countNum: $this.text() }).animate({ countNum: countTo }, {
-              duration: 2200,
-              easing: 'swing',
-              step: function () {
-                $this.text(Math.floor(this.countNum));
-              },
-              complete: function () {
-                $this.text(this.countNum);
-              }
-            });
-          });
-
-          counted = true;
-        }
-      }
-    });
-  </script>
+  <script defer src="assets/safety/safety-hero.js?v=20261023"></script>
+  <script defer src="assets/safety/site-ui.js?v=20261023"></script>
 
 </body>
 
